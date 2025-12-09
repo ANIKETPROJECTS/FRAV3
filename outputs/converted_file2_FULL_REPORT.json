@@ -1,0 +1,41 @@
+{
+    "file": null,
+    "metadata": {
+        "serial": "UNKNOWN",
+        "manufacturer": "UNKNOWN",
+        "year": null,
+        "start_freq": null,
+        "stop_freq": null
+    },
+    "features_used": {
+        "modal_1": 38.983,
+        "modal_2": 43.063,
+        "modal_3": 44.027,
+        "modal_spacing_index": 5.044000000000004,
+        "E_low": -66532.3488001191,
+        "E_mid": -755825.3386088244,
+        "E_high": -36505684.61130271,
+        "midband_turbulence": 0.6126817778220175,
+        "hf_decay_rate": -1.3172400289919237e-05,
+        "global_attenuation": 21.8891762786888
+    },
+    "universal_fault_labels": [
+        "healthy"
+    ],
+    "loss_and_efficiency": {
+        "core_loss_w": 199.5970464003573,
+        "load_loss_w": 15116.506772176488,
+        "impedance_percent_z": 5.0440000000000046e-05,
+        "%R_33C": 1.0088000000000009e-05,
+        "%X_33C": 4.0352000000000036e-05,
+        "total_loss_w": 15316.103818576845,
+        "efficiency_unity_pf": 99.99994956,
+        "efficiency_0.8_pf": 79.99995964800002
+    },
+    "severity": "NONE",
+    "confidence": 0.8,
+    "reason": "All rule-based thresholds lie in the healthy range; no significant abnormality detected.",
+    "base_faults": [
+        "healthy"
+    ]
+}

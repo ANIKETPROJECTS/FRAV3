@@ -1,0 +1,41 @@
+{
+    "file": null,
+    "metadata": {
+        "serial": "UNKNOWN",
+        "manufacturer": "UNKNOWN",
+        "year": null,
+        "start_freq": null,
+        "stop_freq": null
+    },
+    "features_used": {
+        "modal_1": 38.554,
+        "modal_2": 43.063,
+        "modal_3": 44.027,
+        "modal_spacing_index": 5.472999999999999,
+        "E_low": -64483.547455424225,
+        "E_mid": -331508.04278744245,
+        "E_high": -36615655.58754621,
+        "midband_turbulence": 15.719887247719932,
+        "hf_decay_rate": -0.012954658694569009,
+        "global_attenuation": 26.0
+    },
+    "universal_fault_labels": [
+        "radial_deformation"
+    ],
+    "loss_and_efficiency": {
+        "core_loss_w": 193.4506423662727,
+        "load_loss_w": 6630.160855748849,
+        "impedance_percent_z": 5.472999999999999e-05,
+        "%R_33C": 1.0946e-05,
+        "%X_33C": 4.3784e-05,
+        "total_loss_w": 6823.611498115121,
+        "efficiency_unity_pf": 99.99994527,
+        "efficiency_0.8_pf": 79.999956216
+    },
+    "severity": "HIGH",
+    "confidence": 0.9,
+    "reason": "Mid-band turbulence is above the radial deformation threshold (index = 15.720 > 1.2), indicating disturbance consistent with radial deformation.",
+    "base_faults": [
+        "radial_deformation"
+    ]
+}
